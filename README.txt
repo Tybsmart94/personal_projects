@@ -1,0 +1,1 @@
+This repository contains personal projects that I have taken on. They typically have to do with my personal music ratings database, but sometimes they may just be random ideas I have that have to do with data analytics/engineering
