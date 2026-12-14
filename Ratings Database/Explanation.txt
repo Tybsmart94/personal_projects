@@ -1,0 +1,1 @@
+I have a database that contains a ton of info on every album I've ever listened to. These python folders are basically just me running analyses on that data for fun

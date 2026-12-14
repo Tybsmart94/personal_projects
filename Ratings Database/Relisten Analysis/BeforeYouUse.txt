@@ -1,0 +1,3 @@
+Unfortunately, I cannot connect to my database within this environment, so in order for this analysis to work, it requires a hard-coded, raw data file that you have to get from the database if you want updated results.
+
+Current results are from 12/13/26
